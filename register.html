@@ -3,68 +3,173 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Registration Page</title>
+
+    <style>
+       
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(to right, #74ebd5, #9face6);
+            font-family: Arial, sans-serif;
+        }
+
+       
+        form {
+            background: white;
+            padding: 25px;
+            width: 450px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+       
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+      
+        form p {
+            margin-bottom: 15px;
+        }
+
+        
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+       
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 5px;
+        }
+
+       
+        .inline {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #4facfe;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #00c6ff;
+        }
+    </style>
 </head>
+
 <body>
+
     <form action="./login.html">
+
+        <h2>Register</h2>
+
         <p>
-        <label for="">Name</label>
-        <input type="text" placeholder="Enter your name" name="name">
-        </p>
-        <p>
-        <label for="">Email</label>
-        <input type="email" placeholder="Enter your email" name="email">
-        </p>
-        <p>
-            <label for="">Password</label>
-            <input type="password" name="password" placeholder="Password">
-        </p>
-        <p>
-            <label for="">Mobile Number</label>
-            <input type="number" placeholder="Mobile.no" name="Mobile.no">
-        </p>
-        <p>
-            <label for="">Address</label>
-            <textarea name="address" placeholder="Address"></textarea>
-        </p>
-        <p>
-            <label for="">Gender</label>
-            <input type="radio" id="gmen" name="gender">
-            <label for="gmen">Men</label>
-            <input type="radio" name="gender" id="gfemale">
-            <label for="gfemale">Female</label>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
         </p>
 
         <p>
-            <label for="">Profile Picture</label>
-            <input type="file" name="" id="">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
         </p>
 
         <p>
-            <label for="">Current City</label>
-            <select>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter password" required>
+        </p>
+
+        <p>
+            <label for="mobile">Mobile Number</label>
+            <input type="tel" id="mobile" name="mobile" placeholder="Enter mobile number" required>
+        </p>
+
+        <p>
+            <label for="address">Address</label>
+            <textarea id="address" name="address" placeholder="Enter address"></textarea>
+        </p>
+
+        <p>
+            <label>Gender</label>
+            <div class="inline">
+                <input type="radio" id="male" name="gender">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender">
+                <label for="female">Female</label>
+            </div>
+        </p>
+
+        <p>
+            <label for="file">Profile Picture</label>
+            <input type="file" id="file">
+        </p>
+
+        <p>
+            <label for="city">Current City</label>
+            <select id="city">
                 <option>Select Your City</option>
-                <option value="Hyderbad">Hyderbad</option>
-                <option value="Kadapa">Kadapa</option>
-                <option value="Tirupati">Tirupati</option>
+                <option>Hyderabad</option>
+                <option>Kadapa</option>
+                <option>Tirupati</option>
             </select>
         </p>
+
         <p>
-            <label for="">Studies</label>
-            <input type="checkbox" id="10th" name="10th">
-            <label for="10th">10th</label>
-            <input type="checkbox" id="inter" name="Inter">
-            <label for="inter">Inter</label>
-            <input type="checkbox" name="Diploma" id="diploma">
-            <label for="diploma">Diploma</label>
-            <input type="checkbox" name="BTech" id="btech">
-            <label for="btech">BTech</label>
-        </p>
-        <p>
-            <button>Register</button>
+            <label>Studies</label>
+            <div class="inline">
+                <input type="checkbox" id="10th">
+                <label for="10th">10th</label>
+
+                <input type="checkbox" id="inter">
+                <label for="inter">Inter</label>
+
+                <input type="checkbox" id="diploma">
+                <label for="diploma">Diploma</label>
+
+                <input type="checkbox" id="btech">
+                <label for="btech">BTech</label>
+            </div>
         </p>
 
+        <p>
+            <button type="submit">Register</button>
+        </p>
 
     </form>
+
 </body>
 </html>
